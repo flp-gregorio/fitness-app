@@ -1,48 +1,22 @@
-# fitness-app
+# Smol to Swole
 
-This template should help get you started developing with Vue 3 in Vite.
+A simple, single-page fitness app designed to guide you through a 30-session workout program and track your progress. Built with Vue 3, Vite, and TypeScript.
 
-## Recommended IDE Setup
+## Features
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+  * **Predefined Workout Plan**: Follows a 30-session **Push / Pull / Legs** split (a "Bro Split") with predefined warmups and exercises for each day.
+  * **Progress Tracking**: Log the weights you use for each exercise. Your progress is automatically saved to your browser's local storage.
+  * **Sequential Unlocking**: Workouts are completed in order. You must finish a workout before moving on to the next, helping you stay consistent.
+  * **Exercise Descriptions**: Not sure how to perform an exercise? Click the info icon next to any exercise to see a detailed description in a modal.
+  * **Daily Tips**: The dashboard greets you with a random health and fitness fact to keep you motivated and informed.
+  * **Dark Mode**: Includes a toggle for light and dark themes, powered by `@vueuse/core`.
 
-## Recommended Browser Setup
+## Tech Stack
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd) 
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+  * **Framework**: [Vue 3](https://vuejs.org/) (using Composition API)
+  * **Build Tool**: [Vite](https://vitejs.dev/)
+  * **Language**: [TypeScript](https://www.typescriptlang.org/)
+  * **Styling**: `fanta.css` (a custom, lightweight CSS file included in the project)
+  * **Utilities**: [@vueuse/core](https://vueuse.org/) (for dark mode toggle)
 
-## Type Support for `.vue` Imports in TS
-
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
-npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
-npm run dev
-```
-
-### Type-Check, Compile and Minify for Production
-
-```sh
-npm run build
-```
-
-### Lint with [ESLint](https://eslint.org/)
-
-```sh
-npm run lint
-```
+-----
