@@ -13,7 +13,7 @@ const toggleDark = useToggle(isDark)
 
 <template>
   <header>
-    <h1 class="text-gradient">FELIPE</h1>
+    <h1 class="text-gradient">SWOLIFY</h1>
     <button @click="toggleDark()" class="button">
       <span v-if="isDark">🌙</span>
       <span v-else>☀️</span>
@@ -26,7 +26,7 @@ const toggleDark = useToggle(isDark)
     <small>Create by </small>
     <a href="https://github.com/flp-gregorio" target="_blank">
       <img src="https://avatars.githubusercontent.com/u/113314823?v=4" alt="pfp" />
-      <p>flp-gregorio</p>
+      <p>Felip Gregorio</p>
       <i class="fa-brands fa-github"></i>
     </a>
   </footer>
